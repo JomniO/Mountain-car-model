@@ -1,0 +1,58 @@
+[
+  {
+    "test_success_rate_pct": 100.0,
+    "test_avg_reward": -109.48,
+    "test_std_reward": 1.51,
+    "test_best_reward": -104.0,
+    "id": "best_n20_tuned",
+    "label": "Best Tuned (N=20, alpha=0.15->0.01)",
+    "n_bins": 20,
+    "alpha": "0.15 -> 0.01 (linear)",
+    "gamma": 0.99,
+    "epsilon": "1.0 -> 0.0 (60% linear)",
+    "train_time_sec": 28.64,
+    "description": "Our best tuned agent: 20x20 grid with annealed learning rate. Beats -110 solved threshold."
+  },
+  {
+    "test_success_rate_pct": 100.0,
+    "test_avg_reward": -117.68,
+    "test_std_reward": 4.4,
+    "test_best_reward": -111.0,
+    "id": "baseline_n12",
+    "label": "Baseline (N=12, alpha=0.1)",
+    "n_bins": 12,
+    "alpha": "0.1 (fixed)",
+    "gamma": 0.99,
+    "epsilon": "1.0 -> 0.0 (70% linear)",
+    "train_time_sec": 30.99,
+    "description": "Paper grid (12x12) with practical alpha=0.1 and linear epsilon decay."
+  },
+  {
+    "test_success_rate_pct": 12.0,
+    "test_avg_reward": -195.91,
+    "test_std_reward": 11.32,
+    "test_best_reward": -151.0,
+    "id": "gamma_055_paper",
+    "label": "Myopic Paper (N=12, gamma=0.55)",
+    "n_bins": 12,
+    "alpha": "0.1 (fixed)",
+    "gamma": 0.55,
+    "epsilon": "1.0 -> 0.0 (70% linear)",
+    "train_time_sec": 34.23,
+    "description": "Low discount factor gamma=0.55 from Chavali et al. (2022) Table II: fails delayed credit."
+  },
+  {
+    "test_success_rate_pct": 0.0,
+    "test_avg_reward": -200.0,
+    "test_std_reward": 0.0,
+    "test_best_reward": -200.0,
+    "id": "random_baseline",
+    "label": "Random Baseline",
+    "n_bins": 12,
+    "alpha": "-",
+    "gamma": "-",
+    "epsilon": "1.0 (uniform random)",
+    "train_time_sec": 0.0,
+    "description": "Picks Push Left, No Push, or Push Right uniformly at random every step."
+  }
+]
